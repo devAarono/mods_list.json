@@ -1,0 +1,37 @@
+[
+    {
+        "name": "BMW 540i E34",
+        "category": "Járművek",
+        "size": "15 MB",
+        "imageUrl": "https://cs2.gamemodding.com/images/750x407/4a21ee211c8db988f535b2e183a62e40d8c912c615adbb4949cfa1daaa02e330.webp",
+        "downloadUrl":"https://gamemodding.com/en/getmod-260251"
+    },
+    {
+        "name": "Katonai Fegyverek",
+        "category": "Fegyverek",
+        "size": "8 MB",
+        "imageUrl": "https://i.ibb.co/3TjDfFp/weapon1.jpg",
+        "downloadUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+    },
+    {
+        "name": "Ruhacsomag #1",
+        "category": "Skinek",
+        "size": "5 MB",
+        "imageUrl": "https://i.ibb.co/6yFm4Hc/skin1.jpg",
+        "downloadUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+    },
+    {
+        "name": "Realisztikus Víz",
+        "category": "Egyéb",
+        "size": "20 MB",
+        "imageUrl": "https://i.ibb.co/L84f5tK/other1.jpg",
+        "downloadUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+    },
+    {
+        "name": "Motorcsomag",
+        "category": "Járművek",
+        "size": "12 MB",
+        "imageUrl": "https://i.ibb.co/hK2dL6p/car2.jpg",
+        "downloadUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+    }
+]
